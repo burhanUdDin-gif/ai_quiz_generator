@@ -7,7 +7,7 @@ build/
 pubspec.lock
 
 # Secrets - NEVER commit these
-env/dart_defines.json
+/env/dart_defines.json
 android/app/google-services.json
 ios/Runner/GoogleService-Info.plist
 
