@@ -1,0 +1,42 @@
+name: ai_quiz_generator
+description: Create quizzes from your study materials using AI.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # --- Firebase (auth + quiz history) ---
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.4
+
+  # --- Document picking & text extraction ---
+  file_picker: ^8.1.2          # pick documents + save exported files
+  syncfusion_flutter_pdf: ^27.1.58  # PDF text extraction (Syncfusion Community License)
+  archive: ^3.6.1              # unzip .docx / .pptx, and build .docx
+  xml: ^6.5.0                  # parse the XML inside .docx / .pptx
+
+  # --- Export ---
+  pdf: ^3.11.1                 # build the quiz PDF
+
+  # --- AI / networking ---
+  http: ^1.6.0
+  connectivity_plus: ^6.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    # Optional: drop NotoSans-Regular.ttf and NotoSans-Bold.ttf here for
+    # full Unicode support in exported PDFs (see README).
+    - assets/fonts/

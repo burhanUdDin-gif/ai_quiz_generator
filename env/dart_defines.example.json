@@ -1,0 +1,6 @@
+{
+  "AI_PROXY_URL": "",
+  "AI_API_KEY": "PASTE_YOUR_DEV_KEY_HERE_OR_LEAVE_EMPTY_WHEN_USING_A_PROXY",
+  "AI_MODEL": "claude-sonnet-5-5",
+  "AI_ENDPOINT": "https://api.anthropic.com/v1/messages"
+}
