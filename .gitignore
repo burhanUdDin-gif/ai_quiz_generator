@@ -1,16 +1,115 @@
-# Flutter / Dart
+# ===== Secrets: never commit =====
+# Everything in env/ is ignored except the safe template
+env/*
+!env/*.example.json
+.env
+.env.*
+!.env.example
+**/google-services.json
+**/GoogleService-Info.plist
+*serviceAccount*.json
+*service-account*.json
+*firebase-adminsdk*.json
+.firebase/
+# Android signing
+**/android/key.properties
+*.jks
+*.keystore
+# Apple / server signing
+*.p8
+*.p12
+*.pem
+*.key
+*.cer
+*.mobileprovision
+
+# lib/firebase_options.dart is NOT ignored: main.dart needs it to compile.
+
+# ===== Flutter / Dart =====
 .dart_tool/
 .packages
-build/
+.pub/
+.pub-cache/
 .flutter-plugins
 .flutter-plugins-dependencies
-pubspec.lock
+**/doc/api/
+build/
+coverage/
+*.g.dart.cache
+# pubspec.lock is committed on purpose (recommended for apps)
 
-# Secrets - NEVER commit these
-/env/dart_defines.json
-android/app/google-services.json
-ios/Runner/GoogleService-Info.plist
+# ===== Build outputs and big files =====
+*.apk
+*.aab
+*.ipa
+*.appbundle
+*.aar
+*.dill
+*.so
+*.dSYM/
+*.dSYM.zip
+*.symbols
+app.*.map.json
+*.hprof
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+*.iso
+*.dmg
+*.msix
+*.exe
+*.mp4
+*.mov
+*.avi
+*.mkv
 
-# IDE
+# ===== Android =====
+**/android/.gradle/
+**/android/.cxx/
+**/android/.kotlin/
+**/android/captures/
+**/android/local.properties
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+**/android/**/GeneratedPluginRegistrant.java
+
+# ===== iOS / macOS =====
+**/ios/Pods/
+**/macos/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/App.framework
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Runner/GeneratedPluginRegistrant.*
+**/macos/Flutter/ephemeral/
+**/xcuserdata/
+**/DerivedData/
+
+# ===== Desktop / Web / Functions =====
+**/windows/flutter/ephemeral/
+**/linux/flutter/ephemeral/
+.firebaserc.local
+**/node_modules/
+
+# ===== IDE, OS, logs =====
 .idea/
 *.iml
+*.ipr
+*.iws
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+*.log
+.history/
+.atom/
+.buildlog/
+.svn/
